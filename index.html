@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Minimal Bistro – Where simplicity meets exceptional flavor. Fine dining crafted with passion." />
+  <title>Minimal Bistro – Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About us</a></li>
+      <li class="dropdown">
+        <a href="#menu" class="nav-link dropdown-toggle">Menu <span class="arrow">&#9660;</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="#menu">Starters</a></li>
+          <li><a href="#menu">Main Course</a></li>
+          <li><a href="#menu">Desserts</a></li>
+          <li><a href="#menu">Drinks</a></li>
+        </ul>
+      </li>
+    </ul>
+    <a href="#home" class="logo">GO-Food</a>
+    <a href="#reserve" class="btn-reserve">Reserve</a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">Fine Dining Experience</p>
+      <h1 class="hero-title">Minimal Bistro<br />Design</h1>
+      <p class="hero-subtitle">Where simplicity meets exceptional flavor. Every dish crafted with<br />care and served in an atmosphere of quiet elegance.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Chef preparing food" class="about-img" />
+          <div class="about-badge">
+            <span class="badge-number">15+</span>
+            <span class="badge-text">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Crafted with Passion,<br />Served with Love</h2>
+          <p class="about-desc">Born from a deep love of simple, honest food, GO-Food Bistro was founded with one belief — that the finest ingredients, prepared mindfully, speak for themselves. Our chefs bring decades of experience and a relentless attention to detail to every plate.</p>
+          <p class="about-desc">From our wood-fired breads to our hand-picked seasonal produce, every element of your meal tells a story of care.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">Menu Items</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4.9★</span>
+              <span class="stat-label">Average Rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Happy Guests/Week</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU HIGHLIGHT ===== -->
+  <section class="menu-section section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Specialties</span>
+        <h2 class="section-title">Signature Dishes</h2>
+        <p class="section-sub">Each dish is a celebration of seasonal flavors and culinary artistry.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Truffle Risotto" class="menu-img" />
+            <span class="menu-tag">Chef's Pick</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-top">
+              <h3 class="menu-name">Truffle Risotto</h3>
+              <span class="menu-price">$32</span>
+            </div>
+            <p class="menu-desc">Creamy Arborio rice with black truffle shavings, parmesan foam, and chive oil.</p>
+            <div class="menu-footer">
+              <span class="menu-cat">Main Course</span>
+              <button class="btn-small" onclick="openModal('Truffle Risotto','$32','Creamy Arborio rice with black truffle shavings, parmesan foam, and chive oil.','https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80')">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80" alt="Grilled Salmon" class="menu-img" />
+            <span class="menu-tag new">New</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-top">
+              <h3 class="menu-name">Grilled Salmon</h3>
+              <span class="menu-price">$28</span>
+            </div>
+            <p class="menu-desc">Atlantic salmon fillet, citrus beurre blanc, samphire, and roasted cherry tomatoes.</p>
+            <div class="menu-footer">
+              <span class="menu-cat">Main Course</span>
+              <button class="btn-small" onclick="openModal('Grilled Salmon','$28','Atlantic salmon fillet, citrus beurre blanc, samphire, and roasted cherry tomatoes.','https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80')">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500&q=80" alt="Berry Panna Cotta" class="menu-img" />
+          </div>
+          <div class="menu-info">
+            <div class="menu-top">
+              <h3 class="menu-name">Berry Panna Cotta</h3>
+              <span class="menu-price">$14</span>
+            </div>
+            <p class="menu-desc">Silky vanilla panna cotta with a mixed berry coulis and fresh mint garnish.</p>
+            <div class="menu-footer">
+              <span class="menu-cat">Dessert</span>
+              <button class="btn-small" onclick="openModal('Berry Panna Cotta','$14','Silky vanilla panna cotta with a mixed berry coulis and fresh mint garnish.','https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80')">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=500&q=80" alt="Avocado Toast" class="menu-img" />
+            <span class="menu-tag">Popular</span>
+          </div>
+          <div class="menu-info">
+            <div class="menu-top">
+              <h3 class="menu-name">Avocado Bruschetta</h3>
+              <span class="menu-price">$16</span>
+            </div>
+            <p class="menu-desc">House sourdough, smashed avocado, poached egg, microgreens, and chili flakes.</p>
+            <div class="menu-footer">
+              <span class="menu-cat">Starter</span>
+              <button class="btn-small" onclick="openModal('Avocado Bruschetta','$16','House sourdough, smashed avocado, poached egg, microgreens, and chili flakes.','https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=600&q=80')">View Details</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="menu-cta">
+        <a href="#reserve" class="btn btn-primary">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What Guests Say</span>
+        <h2 class="section-title">Loved by Food Lovers</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"An absolutely magical dining experience. The truffle risotto was unlike anything I've ever tasted — pure elegance on a plate."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <p class="author-name">Sarah Mitchell</p>
+              <p class="author-role">Food Critic, The Culinary Post</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"From the moment we walked in, we felt like royalty. The ambiance, the food, the service — GO-Food sets the gold standard for bistro dining."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <p class="author-name">James Patel</p>
+              <p class="author-role">Regular Guest</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"We celebrated our anniversary here and it was perfect. The staff remembered our names and the dessert presentation was stunning."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <p class="author-name">Aisha Nguyen</p>
+              <p class="author-role">Anniversary Dinner Guest</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION ===== -->
+  <section class="reserve-section section" id="reserve">
+    <div class="container">
+      <div class="reserve-grid">
+        <div class="reserve-text">
+          <span class="section-tag light">Book a Table</span>
+          <h2 class="section-title light">Reserve Your<br />Perfect Evening</h2>
+          <p class="reserve-desc">Whether it's an intimate dinner or a celebration, we'll craft a memorable experience just for you. Reservations are recommended.</p>
+          <div class="reserve-info">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <p class="info-label">Location</p>
+                <p class="info-val">Makwanpur, Hetauda</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">🕐</span>
+              <div>
+                <p class="info-label">Hours</p>
+                <p class="info-val">Mon–Sun · 12pm – 10pm</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <p class="info-label">Phone</p>
+                <p class="info-val">+1 (555) 234-5678</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="reserve-form" id="reserveForm" onsubmit="handleReserve(event)">
+          <h3 class="form-title">Make a Reservation</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Time</label>
+              <select id="time" required>
+                <option value="">Select Time</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guests">Number of Guests</label>
+            <select id="guests" required>
+              <option value="">Select</option>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5+ Guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="notes">Special Requests (Optional)</label>
+            <textarea id="notes" placeholder="Dietary needs, celebrations, etc." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">Confirm Reservation</button>
+          <div class="form-success" id="formSuccess">
+            ✅ Reservation confirmed! We'll see you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">Tago</span>
+          <p>Where simplicity meets exceptional flavor. Fine dining crafted with care.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">&#9679; Instagram</a>
+            <a href="#" class="social-link" aria-label="Facebook">&#9679; Facebook</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reserve">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul>
+            <li>Monday – Friday</li>
+            <li>12:00 PM – 10:00 PM</li>
+            <li>Saturday – Sunday</li>
+            <li>11:00 AM – 11:00 PM</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>24 Rue de la Paix</li>
+            <li>Paris, France</li>
+            <li>+1 (555) 234-5678</li>
+            <li>hello@tagobistro.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 GO-Food Bistro. All rights reserved.</p>
+        <p>Made with ♥ for food lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <img src="" alt="Dish" class="modal-img" id="modalImg" />
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <button class="btn btn-primary" onclick="closeModal(); document.querySelector('#reserve').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 60) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+
+    // Smooth active nav link
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 100) current = sec.getAttribute('id');
+      });
+      navLinks.forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+
+    // Intersection Observer for animations
+    const animEls = document.querySelectorAll('.menu-card, .testimonial-card, .about-grid, .stat');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); }
+      });
+    }, { threshold: 0.1 });
+    animEls.forEach(el => observer.observe(el));
+
+    // Modal
+    function openModal(name, price, desc, img) {
+      document.getElementById('modalTitle').textContent = name;
+      document.getElementById('modalPrice').textContent = price;
+      document.getElementById('modalDesc').textContent = desc;
+      document.getElementById('modalImg').src = img;
+      document.getElementById('modalOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Reservation form
+    function handleReserve(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = 'Confirming...';
+      btn.disabled = true;
+      setTimeout(() => {
+        document.getElementById('formSuccess').style.display = 'block';
+        btn.textContent = 'Reservation Sent!';
+      }, 1200);
+    }
+  </script>
+
+</body>
+</html>
